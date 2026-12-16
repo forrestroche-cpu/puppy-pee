@@ -197,15 +197,12 @@ fun PuppyPottyTrackerScreen() {
 
     if (entryToDelete != null) {
         val target = entryToDelete!!
-        val dateTimeStr = SimpleDateFormat("dd/MM HH:mm", Locale.getDefault()).format(Date(target.timestamp))
         AlertDialog(
             onDismissRequest = { entryToDelete = null },
             containerColor = Color(0xFF1A1A1A),
             title = {
                 Text("¿Eliminar registro?", color = Color.White, fontWeight = FontWeight.Bold)
             },
-            text = {
-    
             confirmButton = {
                 TextButton(
                     onClick = {
@@ -761,4 +758,3 @@ fun loadLogs(prefs: android.content.SharedPreferences): List<LogEntry> {
     }
     return list
 }
- 
