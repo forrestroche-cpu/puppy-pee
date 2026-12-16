@@ -207,7 +207,7 @@ fun PuppyPottyTrackerScreen() {
             text = {
                 Text(
                     "Se borrará "${target.type}" ($dateTimeStr) del historial.",
-                    color = Color(0xFFD4D4D4)
+
                 )
             },
             confirmButton = {
