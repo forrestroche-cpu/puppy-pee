@@ -765,3 +765,4 @@ fun loadLogs(prefs: android.content.SharedPreferences): List<LogEntry> {
     }
     return list
 }
+ 
