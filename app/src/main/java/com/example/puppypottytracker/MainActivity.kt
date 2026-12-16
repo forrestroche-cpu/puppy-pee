@@ -205,11 +205,7 @@ fun PuppyPottyTrackerScreen() {
                 Text("¿Eliminar registro?", color = Color.White, fontWeight = FontWeight.Bold)
             },
             text = {
-                Text(
-                    "Se borrará "${target.type}" ($dateTimeStr) del historial.",
-
-                )
-            },
+    
             confirmButton = {
                 TextButton(
                     onClick = {
